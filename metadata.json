@@ -1,0 +1,8 @@
+{
+  "name": "School ERP — Admin Department Panel",
+  "description": "Production School ERP Admin Department Panel connected to Supabase Authentication, PostgreSQL, and Row Level Security for student, teacher, academic, transport, infirmary, and governance operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
